@@ -1,0 +1,5 @@
+# keys are never kept here
+*.pem
+*.key
+# the files to serve are built, not kept
+/public/

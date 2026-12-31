@@ -23,11 +23,11 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/store-dark.png">
-    <img src="images/store-light.png" alt="The store of an installation with invented integrations: a search, the categories, and two of them, garden and workshop, each integration with its icon and one line that says what it does">
+    <img src="images/store-light.png" alt="The first page of the store, in Italian, with invented integrations: a search, the categories, and the most used ones, each with a picture, its icon and one line that says what it does">
   </picture>
 </p>
 
-<p align="center"><em>The store as an owner sees it. These integrations are invented: none exists.</em></p>
+<p align="center"><em>The design of the store, here in Italian. These integrations are invented: none exists.</em></p>
 
 > **Nothing is listed yet, and publishing is not open yet.** The tool that signs and checks an integration is not public.
 
